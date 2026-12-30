@@ -1,0 +1,10 @@
+{
+  "name": "docease-ofd-caj-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "description": "Browser glue only. OFD rendering engine @sharp9/ofdjs (Apache-2.0) and CAJ engine rwv/caj2pdf-rust (MIT) are third-party dependencies, not vendored. See THIRD-PARTY.md.",
+  "dependencies": {
+    "@sharp9/ofdjs": "0.1.0"
+  }
+}
