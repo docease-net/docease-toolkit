@@ -1,0 +1,4 @@
+cd D:\docease\docease-github
+git add .
+git commit -m "这次改了什么"
+git push

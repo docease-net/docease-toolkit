@@ -1,5 +1,8 @@
 # DocEase OFD/CAJ Toolkit · 文易通 OFD/CAJ 工具包
 
+Version: Doc-1.0.0
+
+
 > **Honest scope / 如实说明**：本仓库是**工具包/封装（toolkit/wrapper）**，不是把第三方引擎改名冒充自有核心。OFD 高保真渲染引擎与 CAJ 转换引擎均为第三方开源项目（见 [THIRD-PARTY.md](THIRD-PARTY.md)），本仓库不打包其代码/二进制，只以依赖声明引用；本仓库自有代码（OFD 解析、CAJ 调用封装、浏览器胶水、示例）按 **AGPL-3.0-only** 开源，并提供商业授权（双授权）。
 >
 > This repository is a **toolkit/wrapper**, not a rebranded copy of third-party engines. The OFD rendering engine and the CAJ conversion engine are third-party open-source projects (see [THIRD-PARTY.md](THIRD-PARTY.md)); they are referenced as dependencies, not vendored. Our own code (OFD parser, CAJ wrapper, browser glue, examples) is **AGPL-3.0-only**, with a commercial license available (dual licensing).
@@ -28,8 +31,7 @@ PYTHONPATH=src python -m docease_toolkit.cli caj paper.caj paper.pdf
 ### 企业服务
 - **私有化部署**：见 [docs/private-deployment.md](docs/private-deployment.md)
 - **API**：**目前不存在现成 API**，需新建，见 [docs/api.md](docs/api.md)（不要误以为已有）
-- **商业授权（免 AGPL 义务）**：见 [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) 与 [docs/pricing.md](docs/pricing.md)
-- **联系**：support@docease.net
+- **商业授权（免 AGPL 义务）**：见 [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) 与 [docs/pricing.md](docs/pricing.md)（建议价，待确认，未生效）
 - **赞助**：见 [.github/FUNDING.yml](.github/FUNDING.yml)（GitHub Sponsors 资格取决于居住地与 Stripe Connect 支持地区，发布前需确认）
 
 ### 协议
@@ -54,7 +56,7 @@ python -m unittest discover -s tests
 [docease.net](https://docease.net) offers 88 OFD/CAJ/PDF/Word tools, local in-browser processing. Membership **¥10 / ¥48 / ¥98** (current site pricing prevails).
 
 ### Enterprise
-Private deployment: [docs/private-deployment.md](docs/private-deployment.md) · API: **does not exist yet**, must be built — [docs/api.md](docs/api.md) · Commercial license: [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md), [docs/pricing.md](docs/pricing.md) · Contact: support@docease.net · Sponsoring: [.github/FUNDING.yml](.github/FUNDING.yml).
+Private deployment: [docs/private-deployment.md](docs/private-deployment.md) · API: **does not exist yet**, must be built — [docs/api.md](docs/api.md) · Commercial license: [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md), [docs/pricing.md](docs/pricing.md) (suggested prices, to be confirmed, not in effect) · Sponsoring: [.github/FUNDING.yml](.github/FUNDING.yml).
 
 ### License
 Our code: AGPL-3.0-only ([LICENSE](LICENSE)). Third-party components keep their own licenses and attribution ([THIRD-PARTY.md](THIRD-PARTY.md)). Names/logos are not licensed with the code ([TRADEMARK.md](TRADEMARK.md)). Contributions require the [CLA.md](CLA.md).
