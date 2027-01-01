@@ -15,7 +15,7 @@ AGPL-3.0 要求：分发修改版、或通过网络向用户提供修改版服�
 - 在线站 docease.net 的会员、支付、账号、扣次等系统（不在本仓库内）。
 
 ## 价格
-¥19,800/年/产品，或永久 ¥68,000/产品，见 docs/pricing.md，最终以双方签署合同为准。
+见 docs/pricing.md。以双方签署合同为准，询价 support@docease.net。
 
 ## 联系方式
-support@docease.net
+YOUR-EMAIL（发布前替换为真实商务邮箱）

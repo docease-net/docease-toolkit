@@ -29,10 +29,10 @@ PYTHONPATH=src python -m docease_toolkit.cli caj paper.caj paper.pdf
 不想自己部署：[docease.net](https://docease.net) 提供 OFD/CAJ/PDF/Word 等 88 个工具，本地处理不上传。会员 **¥10 / ¥48 / ¥98**（以网站现行价格为准）。
 
 ### 企业服务
-- **私有化部署**：见 [docs/private-deployment.md](docs/private-deployment.md)
-- **API**：**目前不存在现成 API**，需新建，见 [docs/api.md](docs/api.md)（不要误以为已有）
-- **商业授权（免 AGPL 义务）**：见 [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) 与 [docs/pricing.md](docs/pricing.md)（建议价，待确认，未生效）
-- **赞助**：见 [.github/FUNDING.yml](.github/FUNDING.yml)（GitHub Sponsors 资格取决于居住地与 Stripe Connect 支持地区，发布前需确认）
+- **私有化部署**：标准版 ¥9,800/年、专业版 ¥19,800/年、政务集团版 ¥68,000/年起，见 [docs/private-deployment.md](docs/private-deployment.md)，询价 support@docease.net
+- **API**：即将推出（预约制），免费 66 次/月、¥69/月 1,000 次、¥299/月 10,000 次，见 [docs/api.md](docs/api.md)，预约 support@docease.net
+- **商业授权（免 AGPL 义务）**：¥19,800/年/产品、永久 ¥68,000/产品，见 [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) 与 [docs/pricing.md](docs/pricing.md)，询价 support@docease.net
+- **赞助**：见 [.github/FUNDING.yml](.github/FUNDING.yml)
 
 ### 协议
 自有代码 AGPL-3.0-only（[LICENSE](LICENSE)）；第三方组件保留原协议与署名（[THIRD-PARTY.md](THIRD-PARTY.md)）；名称/LOGO 不随代码授权（[TRADEMARK.md](TRADEMARK.md)）；贡献需同意 [CLA.md](CLA.md)。
@@ -56,7 +56,7 @@ python -m unittest discover -s tests
 [docease.net](https://docease.net) offers 88 OFD/CAJ/PDF/Word tools, local in-browser processing. Membership **¥10 / ¥48 / ¥98** (current site pricing prevails).
 
 ### Enterprise
-Private deployment: [docs/private-deployment.md](docs/private-deployment.md) · API: **does not exist yet**, must be built — [docs/api.md](docs/api.md) · Commercial license: [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md), [docs/pricing.md](docs/pricing.md) (suggested prices, to be confirmed, not in effect) · Sponsoring: [.github/FUNDING.yml](.github/FUNDING.yml).
+Private deployment: Standard ¥9,800/yr, Professional ¥19,800/yr, Government & Enterprise from ¥68,000/yr — [docs/private-deployment.md](docs/private-deployment.md), contact support@docease.net · API: coming soon (by reservation), free 66 calls/mo, ¥69/mo for 1,000, ¥299/mo for 10,000 — [docs/api.md](docs/api.md) · Commercial license: ¥19,800/yr per product, ¥68,000 perpetual — [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md), [docs/pricing.md](docs/pricing.md) · Sponsoring: [.github/FUNDING.yml](.github/FUNDING.yml).
 
 ### License
 Our code: AGPL-3.0-only ([LICENSE](LICENSE)). Third-party components keep their own licenses and attribution ([THIRD-PARTY.md](THIRD-PARTY.md)). Names/logos are not licensed with the code ([TRADEMARK.md](TRADEMARK.md)). Contributions require the [CLA.md](CLA.md).
